@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-02T02:59:58.828620+00:00",
+  "checked_at": "2026-12-03T07:47:13.307389+00:00",
   "scope": "配置自动维护，不代表电视实播",
   "schedule_hours": 6,
   "configuration_changed": false,
   "last_good_config_sha256": "2d192218440ca3fa93c18f42d6d429994cc8717d31db5fe62b13d9cd39b51e5e",
   "device_playback": "未验收",
   "state": "retained",
-  "reason": "JAR缺少所选爬虫类：Wogg",
+  "reason": "URLError: <urlopen error timed out>",
   "last_success_at": "2026-10-28T05:54:38.663183+00:00",
   "live_audit": {
     "scope": "任务运行网络，仅清单/小段HTTP读取，不是家庭联通或实播证明",
@@ -40,7 +40,7 @@
       {
         "url_sha256": "4f7a756c09477061775163742c944575b4a1f851e55e7d169252601ccfeffe6c",
         "http_status": 206,
-        "sample_bytes": 677,
+        "sample_bytes": 656,
         "media_decoded": false,
         "accessible": true
       },
@@ -59,7 +59,7 @@
       {
         "url_sha256": "5c05cec0e0596857e19ef94f3986068e0d0e513c8299e8f3fdd0c708a4994d2d",
         "http_status": 206,
-        "sample_bytes": 764,
+        "sample_bytes": 758,
         "media_decoded": false,
         "accessible": true
       },
@@ -193,7 +193,7 @@
       {
         "url_sha256": "7ddd127f2bb7553bc9d822cfa3977a38a49deb6b2f8a928cfe8c64782f4e003c",
         "http_status": 206,
-        "sample_bytes": 657,
+        "sample_bytes": 636,
         "media_decoded": false,
         "accessible": true
       },
@@ -225,7 +225,7 @@
       {
         "url_sha256": "f7e63987ad217f8e2684aeb4e52093372e49e176a23e562e75f2bd70baef3330",
         "http_status": 206,
-        "sample_bytes": 839,
+        "sample_bytes": 776,
         "media_decoded": false,
         "accessible": true
       },
@@ -237,7 +237,7 @@
       {
         "url_sha256": "89a392e89990a4ea0e7251b396779633df10f9bda36ad2ac45420022bc8c4266",
         "http_status": 206,
-        "sample_bytes": 527,
+        "sample_bytes": 523,
         "media_decoded": false,
         "accessible": true
       },
