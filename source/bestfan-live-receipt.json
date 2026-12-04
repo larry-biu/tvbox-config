@@ -1,6 +1,6 @@
 {
   "upstream": "https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_all.m3u8",
-  "checked_at": "2026-12-03T07:48:34.562623+00:00",
-  "channels": 53,
-  "sha256": "eb06def9334fcf766407cc2dee0f6f10bc764f9d66a73fceedeb84720d09feef"
+  "checked_at": "2026-12-04T08:04:58.128578+00:00",
+  "channels": 56,
+  "sha256": "9fae0b7c409772f275e2c6773efc0fde1dbd74f6ba9595f5a19a2b91d556b000"
 }
