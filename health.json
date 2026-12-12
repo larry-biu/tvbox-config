@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-11T15:26:45.695756+00:00",
+  "checked_at": "2026-12-12T09:44:45.762896+00:00",
   "scope": "配置自动维护，不代表电视实播",
   "schedule_hours": 6,
   "configuration_changed": false,
   "last_good_config_sha256": "2d192218440ca3fa93c18f42d6d429994cc8717d31db5fe62b13d9cd39b51e5e",
   "device_playback": "未验收",
   "state": "retained",
-  "reason": "TimeoutError: The read operation timed out",
+  "reason": "JAR缺少所选爬虫类：Wogg",
   "last_success_at": "2026-10-28T05:54:38.663183+00:00",
   "live_audit": {
     "scope": "任务运行网络，仅清单/小段HTTP读取，不是家庭联通或实播证明",
