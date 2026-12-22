@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-22T14:19:50.565059+00:00",
+  "checked_at": "2026-12-22T23:17:28.361104+00:00",
   "scope": "配置自动维护，不代表电视实播",
   "schedule_hours": 6,
   "configuration_changed": false,
@@ -12,7 +12,7 @@
   "live_audit": {
     "scope": "任务运行网络，仅清单/小段HTTP读取，不是家庭联通或实播证明",
     "checked_endpoints": 63,
-    "accessible": 7,
+    "accessible": 6,
     "channel_count": 58,
     "removed_channels": 0,
     "policy": "地区限制或外网不可达不自动删节目；地址仍由原权威维护流程提供",
@@ -58,10 +58,8 @@
       },
       {
         "url_sha256": "5c05cec0e0596857e19ef94f3986068e0d0e513c8299e8f3fdd0c708a4994d2d",
-        "http_status": 206,
-        "sample_bytes": 764,
-        "media_decoded": false,
-        "accessible": true
+        "accessible": false,
+        "reason": "TimeoutError"
       },
       {
         "url_sha256": "4dfee071ec4d2f1ef04f30c9c8dd23ecda3d224eda5163a276da62fdf2b265db",
@@ -235,7 +233,7 @@
       {
         "url_sha256": "89a392e89990a4ea0e7251b396779633df10f9bda36ad2ac45420022bc8c4266",
         "http_status": 206,
-        "sample_bytes": 459,
+        "sample_bytes": 521,
         "media_decoded": false,
         "accessible": true
       },
