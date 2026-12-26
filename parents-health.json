@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-26T13:26:19.336643+00:00",
+  "checked_at": "2026-12-26T22:06:33.003852+00:00",
   "scope": "GitHub runner video decode; not television playback",
   "channels": [
     {
@@ -9,13 +9,13 @@
       "sources": [
         {
           "source": "primary",
-          "decoded": false,
-          "attempts": 3
+          "decoded": true,
+          "attempts": 2
         },
         {
           "source": "backup",
           "decoded": true,
-          "attempts": 2
+          "attempts": 1
         }
       ]
     },
@@ -25,8 +25,8 @@
       "sources": [
         {
           "source": "primary",
-          "decoded": false,
-          "attempts": 3
+          "decoded": true,
+          "attempts": 1
         },
         {
           "source": "backup",
@@ -41,8 +41,8 @@
       "sources": [
         {
           "source": "primary",
-          "decoded": false,
-          "attempts": 3
+          "decoded": true,
+          "attempts": 1
         },
         {
           "source": "backup",
@@ -57,8 +57,8 @@
       "sources": [
         {
           "source": "primary",
-          "decoded": false,
-          "attempts": 3
+          "decoded": true,
+          "attempts": 2
         },
         {
           "source": "backup",
@@ -70,15 +70,15 @@
   ],
   "refresh": {
     "primary": {
-      "last_refresh_at": "2026-12-26T13:26:19.262761+00:00",
+      "last_refresh_at": "2026-12-26T22:06:32.910719+00:00",
       "age_hours": 0.0
     },
     "backup": {
-      "last_refresh_at": "2026-12-26T13:26:19.291254+00:00",
+      "last_refresh_at": "2026-12-26T22:06:32.950592+00:00",
       "age_hours": 0.0
     }
   },
   "alert_reasons": [],
-  "healthy_runs": 172,
+  "healthy_runs": 173,
   "tv_acceptance": "separate"
 }
