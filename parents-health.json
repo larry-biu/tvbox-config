@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-30T19:43:32.479304+00:00",
+  "checked_at": "2026-12-31T06:48:34.904409+00:00",
   "scope": "GitHub runner video decode; not television playback",
   "channels": [
     {
@@ -15,7 +15,7 @@
         {
           "source": "backup",
           "decoded": true,
-          "attempts": 1
+          "attempts": 2
         }
       ]
     },
@@ -70,15 +70,15 @@
   ],
   "refresh": {
     "primary": {
-      "last_refresh_at": "2026-12-30T19:43:32.129201+00:00",
+      "last_refresh_at": "2026-12-31T06:48:34.786624+00:00",
       "age_hours": 0.0
     },
     "backup": {
-      "last_refresh_at": "2026-12-30T19:43:32.427833+00:00",
+      "last_refresh_at": "2026-12-31T06:48:34.839704+00:00",
       "age_hours": 0.0
     }
   },
   "alert_reasons": [],
-  "healthy_runs": 182,
+  "healthy_runs": 183,
   "tv_acceptance": "separate"
 }
